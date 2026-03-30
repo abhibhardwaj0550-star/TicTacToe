@@ -7,8 +7,6 @@ import cross_icon from '../assets/cross.png'
 
 let data = ["", "", "", "", "", "", "", "", ""];
 
-
-
 const TicTac = () => {
 
     let [count, setCount] = useState(0);
@@ -23,12 +21,7 @@ const TicTac = () => {
     let box7 = useRef(null);
     let box8 = useRef(null);
     let box9 = useRef(null);
-
-
-
     let box_array = [box1, box2, box3, box4, box5, box6, box7, box8, box9]
-
-
 
     const toggle = (e, num) => {
         if (lock) {
@@ -90,7 +83,7 @@ const TicTac = () => {
     const reset = () => {
         setLock(false);
         data = ["", "", "", "", "", "", "", "", ""];
-        titleRef.current.innerHTML = 'Tic Tac Toe In <span> React </span>'
+        titleRef.current.innerHTML = 'Tic Tac Toe <span>React</span>'
         box_array.map((e) => {
             e.current.innerHTML = "";
         })
